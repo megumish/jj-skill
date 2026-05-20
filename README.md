@@ -1,12 +1,12 @@
 # jj-skill
 
-[Agent Skill](https://agentskills.io) for [jujutsu (jj)](https://jj-vcs.github.io/jj/) version control.
+[Agent Skill](https://agentskills.io) for [jujutsu (jj)](https://docs.jj-vcs.dev/) version control.
 
 Teaches AI coding agents to use jj instead of git — covering core workflows, push operations, bookmark management, conflict resolution, and more.
 
 ## Minimum jj version
 
-This skill is tested with jj **0.38.0** and above. See [`.min-jj-version`](.min-jj-version).
+This skill is tested with jj **0.41.0** and above. See [`.min-jj-version`](.min-jj-version).
 
 ## Installation
 

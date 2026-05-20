@@ -31,9 +31,9 @@ If you know git, use this table to find the jj equivalent:
 | `git branch <name>` | `jj bookmark create <name>` | Bookmarks replace branches |
 | `git checkout -b <name>` | `jj new` + `jj bookmark create <name>` | Create new change, then bookmark it |
 | `git push` | `jj git push -b <bookmark>` | Must specify bookmark |
-| `git pull` | `jj git fetch` + `jj rebase -d main@origin` | Fetch then rebase |
+| `git pull` | `jj git fetch` + `jj rebase -o main@origin` | Fetch then rebase |
 | `git stash` | Not needed | Every change is already a commit |
-| `git rebase -i` | `jj rebase -d <dest>` | Non-interactive by default |
+| `git rebase -i` | `jj rebase -o <dest>` | Non-interactive by default |
 | `git reset` | `jj restore` / `jj abandon` | Restore files or abandon changes |
 
 ## Commands to Avoid

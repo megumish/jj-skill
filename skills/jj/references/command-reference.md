@@ -128,7 +128,7 @@ jj log                               # Conflicted changes show conflict marker
 ### Avoiding Conflicts with Rebase
 
 ```bash
-jj rebase -d main@origin             # Rebase current change onto latest main
+jj rebase -o main@origin             # Rebase current change onto latest main
 ```
 
 ## Undo and Recovery
@@ -154,17 +154,17 @@ jj op restore <op-id>                # Restore to a previous operation state
 Move changes to a new parent:
 
 ```bash
-jj rebase -d <destination>           # Rebase current change
-jj rebase -r <rev> -d <destination>  # Rebase a specific change
-jj rebase -s <source> -d <dest>      # Rebase source and descendants
-jj rebase -b <rev> -d <dest>         # Rebase entire branch
+jj rebase -o <destination>           # Rebase current change
+jj rebase -r <rev> -o <destination>  # Rebase a specific change
+jj rebase -s <source> -o <dest>      # Rebase source and descendants
+jj rebase -b <rev> -o <dest>         # Rebase entire branch
 ```
 
 **Example — rebase onto latest main:**
 
 ```bash
 jj git fetch
-jj rebase -d main@origin
+jj rebase -o main@origin
 ```
 
 ### Split
